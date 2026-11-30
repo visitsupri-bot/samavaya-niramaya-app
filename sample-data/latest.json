@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "sections": {
     "schedule": {
       "classes": [
@@ -222,7 +222,7 @@
       }
     },
     "tip": {
-      "featured_condition": "eye_strain",
+      "featured_condition": "frozen_shoulder",
       "conditions": {
         "lower_back_pain": {
           "label": "Lower Back Pain",
@@ -1034,8 +1034,8 @@
           ]
         }
       ],
-      "_featured_source": "bhagavad_gita"
+      "_featured_source": "upanishads"
     }
   },
-  "generated_at": "2026-11-29T00:00:10.441204+00:00"
+  "generated_at": "2026-11-30T00:00:14.529186+00:00"
 }
